@@ -1,0 +1,20 @@
+{
+  "name": "dbt_clickhouse",
+  "package": "dbt-clickhouse",
+  "version": "1.0.0",
+  "title": "مكتبة dbt_clickhouse للغة APL",
+  "description": "مكتبة dbt_clickhouse للغة APL. كلمات عربية للغة APL تلف حزمة dbt.",
+  "entry": "dbt_clickhouse_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dbt-clickhouse"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dbt_clickhouse"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dbt_clickhouse"
+}
